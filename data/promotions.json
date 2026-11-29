@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-11-28T13:15:15+00:00",
+ "generatedAt": "2026-11-29T13:33:56+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -14,13 +14,13 @@
    "ok": true,
    "count": 15,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-11-28T13:14:20+00:00"
+   "updatedAt": "2026-11-29T13:33:00+00:00"
   },
   "coop": {
    "ok": true,
    "count": 30,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-11-28T13:15:15+00:00"
+   "updatedAt": "2026-11-29T13:33:56+00:00"
   }
  },
  "promotions": [
@@ -433,23 +433,6 @@
    "note": ""
   },
   {
-   "externalId": "rk-coop-schoko-bons-kinder-2026-11-26",
-   "name": "Schoko-Bons Kinder",
-   "store": "coop",
-   "category": "epi",
-   "promoPrice": 8.95,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
-   "validFrom": "2026-11-26",
-   "validTo": "2026-12-02",
-   "approxDates": false,
-   "match": "",
-   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/6/6/7/3/6/schoko-bons-kinder--3266736.jpg",
-   "url": "https://fr.rabatt-kompass.ch/produits/kinder",
-   "note": ""
-  },
-  {
    "externalId": "rk-coop-pizza-prosciutto-betty-bossi-2026-11-26",
    "name": "Pizza prosciutto Betty Bossi",
    "store": "coop",
@@ -464,6 +447,23 @@
    "match": "",
    "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/6/6/6/3/7/pizza-prosciutto-betty-bossi--3266637.jpg",
    "url": "https://fr.rabatt-kompass.ch/produits/pizza",
+   "note": ""
+  },
+  {
+   "externalId": "rk-coop-schoko-bons-kinder-2026-11-26",
+   "name": "Schoko-Bons Kinder",
+   "store": "coop",
+   "category": "epi",
+   "promoPrice": 8.95,
+   "regularPrice": null,
+   "discountPct": null,
+   "unitLabel": "",
+   "validFrom": "2026-11-26",
+   "validTo": "2026-12-02",
+   "approxDates": false,
+   "match": "",
+   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/6/6/7/3/6/schoko-bons-kinder--3266736.jpg",
+   "url": "https://fr.rabatt-kompass.ch/produits/kinder",
    "note": ""
   },
   {
@@ -676,8 +676,8 @@
    "store": "coop",
    "category": "vp",
    "promoPrice": 16.95,
-   "regularPrice": null,
-   "discountPct": null,
+   "regularPrice": 22.05,
+   "discountPct": 23,
    "unitLabel": "",
    "validFrom": "2026-11-26",
    "validTo": "2026-12-02",
