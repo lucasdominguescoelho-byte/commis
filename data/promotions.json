@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-12-05T13:30:16+00:00",
+ "generatedAt": "2026-12-06T13:42:27+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -14,13 +14,13 @@
    "ok": true,
    "count": 14,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-05T13:29:16+00:00"
+   "updatedAt": "2026-12-06T13:41:32+00:00"
   },
   "coop": {
    "ok": true,
    "count": 55,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-05T13:30:16+00:00"
+   "updatedAt": "2026-12-06T13:42:27+00:00"
   }
  },
  "promotions": [
@@ -416,23 +416,6 @@
    "note": ""
   },
   {
-   "externalId": "rk-coop-le-gruyere-coop-aop-rape-2026-12-03",
-   "name": "Le Gruyère Coop, AOP, râpé",
-   "store": "coop",
-   "category": "lait",
-   "promoPrice": 6.95,
-   "regularPrice": 8.85,
-   "discountPct": 21,
-   "unitLabel": "3 × 130 g",
-   "validFrom": "2026-12-03",
-   "validTo": "2026-12-09",
-   "approxDates": false,
-   "match": "gruyere",
-   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/4/9/6/2/le-gruyere-coop-aop-rape--3274962.jpg",
-   "url": "https://fr.rabatt-kompass.ch/produits/gruyere",
-   "note": ""
-  },
-  {
    "externalId": "rk-coop-prosecco-doc-vigne-dei-dogi-2026-12-03",
    "name": "Prosecco DOC Vigne dei Dogi",
    "store": "coop",
@@ -447,6 +430,23 @@
    "match": "",
    "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/5/0/8/5/prosecco-doc-vigne-dei-dogi--3275085.jpg",
    "url": "https://fr.rabatt-kompass.ch/produits/prosecco",
+   "note": ""
+  },
+  {
+   "externalId": "rk-coop-le-gruyere-coop-aop-rape-2026-12-03",
+   "name": "Le Gruyère Coop, AOP, râpé",
+   "store": "coop",
+   "category": "lait",
+   "promoPrice": 6.95,
+   "regularPrice": 8.85,
+   "discountPct": 21,
+   "unitLabel": "3 × 130 g",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-09",
+   "approxDates": false,
+   "match": "gruyere",
+   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/4/9/6/2/le-gruyere-coop-aop-rape--3274962.jpg",
+   "url": "https://fr.rabatt-kompass.ch/produits/gruyere",
    "note": ""
   },
   {
@@ -603,23 +603,6 @@
    "note": ""
   },
   {
-   "externalId": "rk-coop-biere-lager-tell-2026-12-03",
-   "name": "Bière Lager Tell",
-   "store": "coop",
-   "category": "bois",
-   "promoPrice": 11.95,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
-   "validFrom": "2026-12-03",
-   "validTo": "2026-12-09",
-   "approxDates": false,
-   "match": "",
-   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/5/1/0/9/biere-lager-tell--3275109.jpg",
-   "url": "https://fr.rabatt-kompass.ch/produits/biere-15712",
-   "note": ""
-  },
-  {
    "externalId": "rk-coop-prosecco-doc-rose-raphael-dal-bo-millesimato-202-2026-12-03",
    "name": "Prosecco DOC Rosé Raphael Dal Bo Millesimato 2025 bio Naturaplan",
    "store": "coop",
@@ -634,6 +617,23 @@
    "match": "",
    "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/5/0/8/2/prosecco-doc-rose-raphael-dal-bo--3275082.jpg",
    "url": "https://fr.rabatt-kompass.ch/produits/prosecco",
+   "note": ""
+  },
+  {
+   "externalId": "rk-coop-biere-lager-tell-2026-12-03",
+   "name": "Bière Lager Tell",
+   "store": "coop",
+   "category": "bois",
+   "promoPrice": 11.95,
+   "regularPrice": null,
+   "discountPct": null,
+   "unitLabel": "",
+   "validFrom": "2026-12-03",
+   "validTo": "2026-12-09",
+   "approxDates": false,
+   "match": "",
+   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/5/1/0/9/biere-lager-tell--3275109.jpg",
+   "url": "https://fr.rabatt-kompass.ch/produits/biere-15712",
    "note": ""
   },
   {
@@ -795,8 +795,8 @@
    "store": "coop",
    "category": "vp",
    "promoPrice": 16.95,
-   "regularPrice": null,
-   "discountPct": null,
+   "regularPrice": 22.4,
+   "discountPct": 24,
    "unitLabel": "",
    "validFrom": "2026-12-03",
    "validTo": "2026-12-09",
