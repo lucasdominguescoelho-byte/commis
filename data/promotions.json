@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-12-06T13:42:27+00:00",
+ "generatedAt": "2026-12-07T15:43:04+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -12,15 +12,15 @@
   },
   "migros": {
    "ok": true,
-   "count": 14,
+   "count": 13,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-06T13:41:32+00:00"
+   "updatedAt": "2026-12-07T15:42:05+00:00"
   },
   "coop": {
    "ok": true,
    "count": 55,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-06T13:42:27+00:00"
+   "updatedAt": "2026-12-07T15:43:04+00:00"
   }
  },
  "promotions": [
@@ -56,23 +56,6 @@
    "match": "tomate cerise",
    "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/2/3/3/4/tomates-cerises-en-grappe--3272334.jpg",
    "url": "https://fr.rabatt-kompass.ch/produits/tomates",
-   "note": ""
-  },
-  {
-   "externalId": "rk-migros-nuggets-de-poulet-migros-2026-12-03",
-   "name": "Nuggets de poulet Migros",
-   "store": "migros",
-   "category": "vp",
-   "promoPrice": 4.85,
-   "regularPrice": 7.3,
-   "discountPct": 33,
-   "unitLabel": "500 g",
-   "validFrom": "2026-12-03",
-   "validTo": "2026-12-06",
-   "approxDates": false,
-   "match": "",
-   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/7/2/4/1/2/nuggets-de-poulet-migros--3272412.jpg",
-   "url": "https://fr.rabatt-kompass.ch/produits/nuggets-de-poulet",
    "note": ""
   },
   {
