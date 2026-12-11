@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-12-10T19:53:08+00:00",
+ "generatedAt": "2026-12-11T21:03:29+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -14,13 +14,13 @@
    "ok": true,
    "count": 24,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-10T19:52:08+00:00"
+   "updatedAt": "2026-12-11T21:02:33+00:00"
   },
   "coop": {
    "ok": true,
    "count": 42,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-10T19:53:08+00:00"
+   "updatedAt": "2026-12-11T21:03:29+00:00"
   }
  },
  "promotions": [
@@ -642,8 +642,8 @@
    "store": "coop",
    "category": "fl",
    "promoPrice": 7.15,
-   "regularPrice": null,
-   "discountPct": null,
+   "regularPrice": 8.95,
+   "discountPct": 20,
    "unitLabel": "500 ml",
    "validFrom": "2026-12-10",
    "validTo": "2026-12-16",
@@ -931,9 +931,9 @@
    "store": "coop",
    "category": "vp",
    "promoPrice": 15.95,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
+   "regularPrice": 20.05,
+   "discountPct": 20,
+   "unitLabel": "340 g",
    "validFrom": "2026-12-10",
    "validTo": "2026-12-16",
    "approxDates": false,
