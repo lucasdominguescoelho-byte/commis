@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-12-12T19:50:17+00:00",
+ "generatedAt": "2026-12-13T19:15:43+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -14,13 +14,13 @@
    "ok": true,
    "count": 24,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-12T19:49:20+00:00"
+   "updatedAt": "2026-12-13T19:14:51+00:00"
   },
   "coop": {
    "ok": true,
    "count": 42,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-12T19:50:17+00:00"
+   "updatedAt": "2026-12-13T19:15:43+00:00"
   }
  },
  "promotions": [
