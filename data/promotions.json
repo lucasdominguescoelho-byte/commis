@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-12-17T11:04:56+00:00",
+ "generatedAt": "2026-12-18T10:40:24+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -14,13 +14,13 @@
    "ok": true,
    "count": 40,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-17T11:03:54+00:00"
+   "updatedAt": "2026-12-18T10:39:18+00:00"
   },
   "coop": {
    "ok": true,
    "count": 59,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-17T11:04:56+00:00"
+   "updatedAt": "2026-12-18T10:40:24+00:00"
   }
  },
  "promotions": [
@@ -1390,9 +1390,9 @@
    "store": "coop",
    "category": "lait",
    "promoPrice": 14.5,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
+   "regularPrice": 15.8,
+   "discountPct": 8,
+   "unitLabel": "250 g",
    "validFrom": "2026-12-17",
    "validTo": "2026-12-21",
    "approxDates": false,
@@ -1475,9 +1475,9 @@
    "store": "coop",
    "category": "vp",
    "promoPrice": 15.95,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
+   "regularPrice": 20.05,
+   "discountPct": 20,
+   "unitLabel": "340 g",
    "validFrom": "2026-12-17",
    "validTo": "2026-12-21",
    "approxDates": false,
@@ -1606,23 +1606,6 @@
    "note": ""
   },
   {
-   "externalId": "rk-coop-champagne-aoc-grand-vintage-millesime-charles-be-2026-12-17",
-   "name": "Champagne AOC Grand Vintage Millésimé Charles Bertin 2020",
-   "store": "coop",
-   "category": "bois",
-   "promoPrice": 26.95,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-21",
-   "approxDates": false,
-   "match": "",
-   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/9/4/0/5/4/champagne-aoc-grand-vintage-millesime--3294054.jpg",
-   "url": "https://fr.rabatt-kompass.ch/produits/champagne-16261",
-   "note": ""
-  },
-  {
    "externalId": "rk-coop-biere-blonde-artisanale-swaf-2026-12-17",
    "name": "Bière blonde artisanale Swaf",
    "store": "coop",
@@ -1637,6 +1620,23 @@
    "match": "",
    "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/9/3/9/0/4/biere-blonde-artisanale-swaf--3293904.jpg",
    "url": "https://fr.rabatt-kompass.ch/produits/biere-15712",
+   "note": ""
+  },
+  {
+   "externalId": "rk-coop-champagne-aoc-grand-vintage-millesime-charles-be-2026-12-17",
+   "name": "Champagne AOC Grand Vintage Millésimé Charles Bertin 2020",
+   "store": "coop",
+   "category": "bois",
+   "promoPrice": 26.95,
+   "regularPrice": null,
+   "discountPct": null,
+   "unitLabel": "",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-21",
+   "approxDates": false,
+   "match": "",
+   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/9/4/0/5/4/champagne-aoc-grand-vintage-millesime--3294054.jpg",
+   "url": "https://fr.rabatt-kompass.ch/produits/champagne-16261",
    "note": ""
   },
   {
