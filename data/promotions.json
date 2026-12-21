@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-12-20T10:15:45+00:00",
+ "generatedAt": "2026-12-21T12:00:22+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -12,35 +12,18 @@
   },
   "migros": {
    "ok": true,
-   "count": 40,
+   "count": 39,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-20T10:14:48+00:00"
+   "updatedAt": "2026-12-21T11:59:22+00:00"
   },
   "coop": {
    "ok": true,
    "count": 59,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-20T10:15:45+00:00"
+   "updatedAt": "2026-12-21T12:00:22+00:00"
   }
  },
  "promotions": [
-  {
-   "externalId": "rk-migros-filet-de-porc-enrobe-de-lard-2026-12-17",
-   "name": "Filet de porc enrobé de lard",
-   "store": "migros",
-   "category": "vp",
-   "promoPrice": 2.95,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "approxDates": false,
-   "match": "filet porc",
-   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/9/0/5/9/5/filet-de-porc-enrobe-de-lard--3290595.jpg",
-   "url": "https://fr.rabatt-kompass.ch/produits/viande-de-porc",
-   "note": ""
-  },
   {
    "externalId": "rk-migros-filet-d-agneau-migros-2026-12-17",
    "name": "Filet d’agneau Migros",
