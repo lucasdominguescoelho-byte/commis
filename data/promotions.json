@@ -1,7 +1,7 @@
 {
  "app": "cabas",
  "version": 1,
- "generatedAt": "2026-12-23T11:39:28+00:00",
+ "generatedAt": "2026-12-24T11:42:29+00:00",
  "sources": {
   "lidl": {
    "ok": false,
@@ -14,13 +14,13 @@
    "ok": true,
    "count": 63,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-23T11:38:39+00:00"
+   "updatedAt": "2026-12-24T11:41:37+00:00"
   },
   "coop": {
    "ok": true,
    "count": 34,
    "origine": "rabatt-kompass.ch (catalogue romand)",
-   "updatedAt": "2026-12-23T11:39:28+00:00"
+   "updatedAt": "2026-12-24T11:42:29+00:00"
   }
  },
  "promotions": [
@@ -603,23 +603,6 @@
    "note": ""
   },
   {
-   "externalId": "rk-migros-boulette-de-viande-melangee-migros-2026-12-17",
-   "name": "Boulette de viande mélangée Migros",
-   "store": "migros",
-   "category": "vp",
-   "promoPrice": 6.95,
-   "regularPrice": null,
-   "discountPct": null,
-   "unitLabel": "",
-   "validFrom": "2026-12-17",
-   "validTo": "2026-12-24",
-   "approxDates": false,
-   "match": "",
-   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/9/0/6/0/4/boulette-de-viande-melangee-migros--3290604.jpg",
-   "url": "https://fr.rabatt-kompass.ch/produits/viande-de-porc",
-   "note": ""
-  },
-  {
    "externalId": "rk-migros-jambon-cru-des-grisons-specialite-suisse-ip-suis-2026-12-17",
    "name": "Jambon cru des Grisons Spécialité Suisse, IP-SUISSE",
    "store": "migros",
@@ -651,6 +634,23 @@
    "match": "jambon cru",
    "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/3/0/1/7/1/3/jambon-cru-des-grisons-specialite-suisse--3301713.jpg",
    "url": "https://fr.rabatt-kompass.ch/produits/jambon",
+   "note": ""
+  },
+  {
+   "externalId": "rk-migros-boulette-de-viande-melangee-migros-2026-12-17",
+   "name": "Boulette de viande mélangée Migros",
+   "store": "migros",
+   "category": "vp",
+   "promoPrice": 6.95,
+   "regularPrice": null,
+   "discountPct": null,
+   "unitLabel": "",
+   "validFrom": "2026-12-17",
+   "validTo": "2026-12-24",
+   "approxDates": false,
+   "match": "",
+   "photo": "https://fr.rabatt-kompass.ch/public/gimg/3/2/9/0/6/0/4/boulette-de-viande-melangee-migros--3290604.jpg",
+   "url": "https://fr.rabatt-kompass.ch/produits/viande-de-porc",
    "note": ""
   },
   {
@@ -1305,8 +1305,8 @@
    "store": "coop",
    "category": "vp",
    "promoPrice": 14.95,
-   "regularPrice": 17.2,
-   "discountPct": 13,
+   "regularPrice": null,
+   "discountPct": null,
    "unitLabel": "",
    "validFrom": "2026-12-22",
    "validTo": "2026-12-28",
@@ -1339,9 +1339,9 @@
    "store": "coop",
    "category": "vp",
    "promoPrice": 15.95,
-   "regularPrice": 20.05,
-   "discountPct": 20,
-   "unitLabel": "340 g",
+   "regularPrice": null,
+   "discountPct": null,
+   "unitLabel": "",
    "validFrom": "2026-12-22",
    "validTo": "2026-12-28",
    "approxDates": false,
